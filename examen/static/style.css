@@ -1,0 +1,97 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#f0f0f0;
+}
+
+.contenedor{
+    display:flex;
+    gap:20px;
+}
+
+.boton{
+    width:150px;
+    height:150px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-decoration:none;
+    font-size:20px;
+    font-family:Arial;
+    font-weight:bold;
+
+    border-radius:10px;
+}
+
+.magenta{
+    background:#aa169e;
+    color:white;
+}
+
+.verde{
+    background:#8fc839;
+    color:white;
+}
+
+.formulario{
+    width: 500px;
+    padding: 30px;
+
+    background: white;
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px gray;
+}
+
+.formulario h1{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.fila{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.fila label{
+    width: 150px;
+    font-weight: bold;
+}
+
+.fila input{
+    flex: 1;
+    padding: 10px;
+}
+
+button{
+    width: 50%;
+    padding: 12px;
+
+    background: blue;
+    color: white;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+.resultado{
+    margin-top: 25px;
+    padding: 15px;
+
+    background: #f2f2f2;
+    border-radius: 5px;
+}
